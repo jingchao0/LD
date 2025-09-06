@@ -1,0 +1,4 @@
+﻿  APCLoader.cpp
+D:\demo\APCLoader\APCLoader.cpp(281,37): warning C4305: “参数”: 从“int”到“BYTE”截断
+D:\demo\APCLoader\APCLoader.cpp(281,37): warning C4309: “参数”: 截断常量值
+  APCLoader.vcxproj -> D:\demo\APCLoader\x64\Debug\APCLoader.exe

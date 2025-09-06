@@ -1,0 +1,4 @@
+1.使用sgn32做原始shellcode进行混淆，如output_64
+2.使用shellcode_encoder做base64加密，shellcode_encoder.exe hx_output_64.bin base64_output_64.txt
+3.加密后文件如base64_output_64.txt上传github
+4.使用APCLoader下载执行

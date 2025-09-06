@@ -1,0 +1,6 @@
+﻿  shellcode_encoder.cpp
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 234 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  shellcode_encoder.vcxproj -> D:\demo\APCLoader\x64\Release\shellcode_encoder.exe
